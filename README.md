@@ -20,17 +20,20 @@ I'm studying data science to put this practice on firmer theoretical ground.
 **Knowledge attrition in open source software**
 
 When a developer leaves a project, is what they knew carried on by the people who
-remain, or is it lost? I work with public GitHub data, using survival analysis to
-model what happens after a contributor's last commit.
+remain, or is it lost? I work with public GitHub data and follow the files a departing
+developer knew best: how many active people still know each file (none, one, or
+several), or whether the file has been deleted.
 
-What makes this interesting is that "carried on" and "lost" are not one outcome with
-two labels. They are competing possibilities, and telling them apart changes what the
-data is able to say.
+What makes this interesting is that knowledge is not simply carried on or lost once.
+A file can lose its last knower, be picked up by someone new, and lose them again.
+Modelling these as moves between states, rather than as one final outcome, changes
+what the data is able to say, and lets me predict from what is known at the time of
+departure which files are likely to be left with no one who knows them.
 
 ## Interests
 
 - Causal inference and causal discovery
-- Survival analysis and competing risks
+- Survival analysis: competing risks and multi-state models
 - Machine learning for manufacturing data
 - Cognition and behavior in driving
 
