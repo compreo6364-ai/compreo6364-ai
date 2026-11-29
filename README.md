@@ -6,8 +6,10 @@ First-year master's student, Graduate School of Data Science, Shiga University
 
 I came to data science after fifteen years in production engineering and production management. 
 What brought me here was something I kept running into on the shop floor: the records were complete, but the reasoning behind them was not.
+
 My career took me from the factory floor to plant operations and manufacturing planning across Japan, China, Poland and Türkiye. 
 I used Six Sigma analysis to replace full inspection with sampling, and standardized investment decisions across 15 plants with ROI/DCF.
+
 Now I lead an equipment engineering team at an automotive electronics plant, automating routine work with RPA and structuring tacit know-how for AI. 
 I'm studying data science to put this practice on firmer theoretical ground.
 
